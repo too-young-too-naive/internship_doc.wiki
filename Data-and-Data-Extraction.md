@@ -1,5 +1,3 @@
-# Appendix: Data and Data Extraction  
-
 This page is introduction and documentation of the crawled websites and extracted data. During 7 weeks I crawled more than 7 big medical websites such as [msdmanuals](https://www.msdmanuals.com/zh/%E4%B8%93%E4%B8%9A),  [寻医问药](http://www.xywy.com/) and so on, acquired more than 20 GB\'s data including 400,000 question-answer pairs and 50,000 medical knowledge items. Here let me lead you to go through this sweaty data extraction road.  
  
 ## Crawled Website  
@@ -43,8 +41,10 @@ jinilang
 </pre>  
 
 ### A+医学百科 `a_hospital`  
-<pre style="background:#fff;color:#000">.
-a_hospital
+
+主要爬取了
+<pre style="background:#fff;color:#000">
+a_hospital检查类项目和[症状类项目](http://www.a-hospital.com/w/%E7%97%87%E7%8A%B6%E6%9D%A1%E7%9B%AE%E7%B4%A2%E5%BC%95-A)。
 ├── jiancha //A+医学百科检查类项目
 │   ├── inspection_html //未解析的原数据
 │   └── inspection_related_html //已解析的数据
@@ -56,6 +56,7 @@ a_hospital
 在`zhengzhuang`文件夹下， 是所有关于症状的HTML未解析文件（`zhengzhuang_html`），鉴于`a_hospital`这个网站封禁IP比较敏感， 所以未有更多爬取信息。  
 
 ### 艾兰伯曼 `alabmed`  
+主要爬取类艾兰伯曼的[检验类项目](http://www.alabmed.com/list-18-1.html)和[临床指标含义](http://www.alabmed.com/list-19-1.html)。
 <pre style="background:#fff;color:#000">
 alabmed
 ├── jianyan //艾兰伯曼检验类项目

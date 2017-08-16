@@ -42,9 +42,9 @@ jinilang
 
 ### A+医学百科 `a_hospital`  
 
-主要爬取了
+主要爬取了检查类项目和[症状类项目](http://www.a-hospital.com/w/%E7%97%87%E7%8A%B6%E6%9D%A1%E7%9B%AE%E7%B4%A2%E5%BC%95-A)。
 <pre style="background:#fff;color:#000">
-a_hospital检查类项目和[症状类项目](http://www.a-hospital.com/w/%E7%97%87%E7%8A%B6%E6%9D%A1%E7%9B%AE%E7%B4%A2%E5%BC%95-A)。
+a_hospital
 ├── jiancha //A+医学百科检查类项目
 │   ├── inspection_html //未解析的原数据
 │   └── inspection_related_html //已解析的数据

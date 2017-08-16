@@ -68,6 +68,8 @@ alabmed
 </pre>  
 
 ### 久久问医 `ask_99`  
+主要爬取久久问医的[名医问答](http://ask.9939.com/)信息。 
+
 <pre style="background:#fff;color:#000">ask_99
 └── expert_qa //久久问医名医问答对
     ├── expert_qa_data //已解析的数据
